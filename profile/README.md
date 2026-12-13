@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="../brand/symbol.svg" width="96" height="96" alt="Rusty Crab Labs logo" />
+<img src="../brand/logo.svg" width="96" height="96" alt="Rusty Crab Labs logo" />
 
 # Rusty Crab Labs
 

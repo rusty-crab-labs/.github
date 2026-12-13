@@ -1,4 +1,10 @@
+<div align="center">
+
+<img src="./brand/logo.svg" width="80" height="80" alt="Rusty Crab Labs logo" />
+
 # rusty-crab-labs/.github
+
+</div>
 
 Organization-wide profile, brand assets, and community health defaults for **Rusty Crab Labs**.
 
