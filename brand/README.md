@@ -40,9 +40,31 @@ The Rusty Crab Labs mark is built from two symmetrical geometric pincers interlo
 
 ## Color Palette
 
+### Brand Accents
+
 | Token | Hex | Role |
 | :---- | :-- | :--- |
-| **Ember** | `#FB923C` | Upper claw highlight, primary warm accent |
-| **Rust** | `#EA580C` | Lower claw base, brand anchor |
-| **Obsidian Canvas** | `#0F1117` | Neutral dark tile and background |
-| **Slate Border** | `#30363D` | Subtle dark-mode outlines |
+| **Ember** | `#FB923C` | Upper claw highlight, primary dark-mode warm accent |
+| **Rust** | `#EA580C` | Lower claw base, primary light-mode warm accent |
+
+### Dark Surfaces
+
+| Token | Hex | Role |
+| :---- | :-- | :--- |
+| **Obsidian Canvas** | `#0F1117` | Page background and icon tile |
+| **Obsidian Surface** | `#161B22` | Cards, navigation bars, tables |
+| **Obsidian Elevated** | `#1C2128` | Code blocks, table headers, subtle controls |
+| **Slate Border** | `#30363D` | Uniform borders and dividers |
+| **Dark Text Primary** | `#E6EDF3` | Headings and primary copy |
+| **Dark Text Muted** | `#8B949E` | Secondary labels and metadata |
+
+### Light Surfaces
+
+| Token | Hex | Role |
+| :---- | :-- | :--- |
+| **Alabaster Canvas** | `#F8FAFC` | Page background |
+| **Paper Surface** | `#FFFFFF` | Cards, navigation bars, tables |
+| **Fog Surface** | `#F1F5F9` | Code blocks, table headers, subtle controls |
+| **Stone Border** | `#E2E8F0` | Uniform borders and dividers |
+| **Light Text Primary** | `#0F172A` | Headings and primary copy |
+| **Light Text Muted** | `#475569` | Secondary labels and metadata |
