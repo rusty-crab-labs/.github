@@ -12,3 +12,4 @@ Organization-wide profile, brand assets, and community health defaults for **Rus
 - [`brand/`](./brand/README.md) - Logos, favicons, and color palette.
 - [`.github/ISSUE_TEMPLATE/`](./.github/ISSUE_TEMPLATE/) - Default bug report and feature request templates.
 - [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md) - Organization code of conduct.
+- [`SECURITY.md`](./SECURITY.md) - How to report a vulnerability in any repository.
