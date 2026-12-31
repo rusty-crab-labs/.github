@@ -5,7 +5,7 @@
 Please do not open a public issue for a vulnerability. Report it privately, in either way:
 
 - On GitHub: open the repository's **Security** tab and choose **Report a vulnerability**.
-- By email: `security@barnacleci.dev`.
+- By email: `security@rustycrablabs.dev`.
 
 Include what you found and how to reproduce it. We reply within 2 business days.
 
